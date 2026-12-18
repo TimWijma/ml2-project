@@ -1,0 +1,9 @@
+torch
+transformers
+datasets
+accelerate
+tqdm
+scikit-learn
+
+pip
+ipykernel
